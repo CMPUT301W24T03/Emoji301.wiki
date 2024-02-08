@@ -1,27 +1,43 @@
 # Sprint Planning
 ## Attendees
-- Aivan, Akila, Syjer, Anwen  
+- [x] Aivan 
+- [x] Akila
+- [x] Syjer 
+- [x] Anwen  
+- [] Samuel
+- [] Snehal
 ## Time Frame
-- 
+February 7, 2024 - February 9, 2024
 ## Discussion: 
 - How to do Sprint and Figma
+- Explored navigation graph for the app, logic behind the elements and the UI.
+- Discussed the appropriate time for the team to meet
 ## Sprint Plan and Assignment
-- assignment: Everyone
-
-
+Disucssion of the project and the requirements. 
+- Assignment: Everyone
 
 # Daily Standups
 ## February 7, 2024 (Wednesday)
-aivan : created a skeleton format for wiki.  Planning on filling out whentomeet
-
-anwen: created a skeleton format for wiki.  Planning on filling out whentomeet
-
-syjer: Started on UI Layout. Planning to fill out whentomeet
-
-Akila: General brainstorming. Planning to fill out whentomeet
-
- 
+**Attendees:** Aivan, Anwen, Syjer, Akila  
+- Aivan: Created a skeleton format for wiki.  Planning on filling out whentomeet.  
+- Anwen: Created a skeleton format for wiki.  Planning on filling out whentomeet.  
+- Syjer: Started on UI Layout. Planning to fill out whentomeet
+- Akila: General brainstorming. Planning to fill out whentomeet
 ## February 8, 2024 (Thursday)
 ## February 9, 2024 (Friday)
+
 # Sprint Review & Retrospective
+## Attendees
+- [x] Aivan 
+- [x] Akila
+- [x] Syjer 
+- [x] Anwen  
+- [] Samuel
+- [] Snehal
+## Completed Work
 - TA briefed about Sprint Planning, attendance and Project Part 2
+## Takeaways
+- Need to be more proactive in the future
+- Proper communication is key. Meetings should be scheduled and attended by all members
+- Split the work and assign tasks to each member to avoid overlapping and confusion
+- Meeting time must be decided and followed by all members
