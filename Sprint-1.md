@@ -29,7 +29,7 @@ Disucssion of the project and the requirements.
 - Anwen: Discussed Check-In System and organizing the stories. Finishing the skeleton mockup for the UI
 - Akila: Discussed Check-In System and organizing the stories. Will work on User Stories and finishing the skeleton mockup for the UI.
 - Aivan: Discussed Check-In System and worked on Wiki. Work to implement the User Stories in the backlog. 
-- Snehal: Discussed Check-In System System and worked on Wiki.  
+- Snehal: Discussed Check-In System System and worked on Wiki.  Work to implement the User Stories in the backlog. 
 ## February 9, 2024 (Friday)
 
 # Sprint Review & Retrospective
