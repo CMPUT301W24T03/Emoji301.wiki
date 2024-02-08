@@ -1,2 +1,3 @@
 # Sprint Planning
-# testing
+# Daily Standups
+# Sprint Review
