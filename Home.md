@@ -9,11 +9,15 @@
 | schan5 | Samuel Chang |
 |snehal1 | Snehal Ray |
 
-# Project Parts
+# Project Milestones
 Part 1
 * Team
-
 Part 2
+* Sometjing
+
+
+# Sprints
+Sprint 1
 * Sprint Plan
 * Daily Standup
 * Sprint Review
