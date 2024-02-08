@@ -10,14 +10,15 @@
 |snehal1 | Snehal Ray |
 
 # Project Milestones
-Part 1
-* Team
-Part 2
-* Sometjing
+- Part 1
+  - Team
+
+- Part 2
+  - Test
 
 
 # Sprints
-Sprint 1
-* Sprint Plan
-* Daily Standup
-* Sprint Review
+- Sprint 1
+  - Sprint Plan
+  - Daily Standup
+  - Sprint Review
