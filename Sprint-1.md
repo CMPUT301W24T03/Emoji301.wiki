@@ -4,8 +4,8 @@
 - [x] Akila
 - [x] Syjer 
 - [x] Anwen  
-- [] Samuel
-- [] Snehal
+- [ ] Samuel
+- [ ] Snehal
 ## Time Frame
 February 7, 2024 - February 9, 2024
 ## Discussion: 
@@ -32,8 +32,8 @@ Disucssion of the project and the requirements.
 - [x] Akila
 - [x] Syjer 
 - [x] Anwen  
-- [] Samuel
-- [] Snehal
+- [ ] Samuel
+- [ ] Snehal
 ## Completed Work
 - TA briefed about Sprint Planning, attendance and Project Part 2
 ## Takeaways
