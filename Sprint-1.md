@@ -1,6 +1,13 @@
 # Sprint Planning
 ## Attendees: 
--** akila, anwen, aivan, syjer**  samuel, snehal
+- 
+## Time Frame
+- 
+## Discussion: 
+- How to do Sprint and Figma
+## Sprint Plan and Assignment
+- 
+
 
 
 # Daily Standups
