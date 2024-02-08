@@ -24,11 +24,12 @@ Disucssion of the project and the requirements.
 - Syjer: Started on UI Layout. Planning to fill out whentomeet
 - Akila: General brainstorming. Planning to fill out whentomeet
 ## February 8, 2024 (Thursday)
-- Syjer:
-- Anwen:
-- Akila:
-- Aivan: 
-- Snehal: 
+**Attendees:** Akila, Anwen, Sjyer, Snehal, Aivan
+- Syjer: Discussed Check-In System and organizing the stories. Finishing the skeleton mockup for the UI and start on the figma
+- Anwen: Discussed Check-In System and organizing the stories. Finishing the skeleton mockup for the UI
+- Akila: Discussed Check-In System and organizing the stories. Will work on User Stories and finishing the skeleton mockup for the UI.
+- Aivan: Discussed Check-In System and worked on Wiki. Work to implement the User Stories in the backlog. 
+- Snehal: Discussed Check-In System System and worked on Wiki.  
 ## February 9, 2024 (Friday)
 
 # Sprint Review & Retrospective
