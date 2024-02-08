@@ -1,8 +1,6 @@
 # Sprint Planning
-## Attendees: akila, anwen, aivan, syjer
-
-
-absentee: samuel, snehal
+## Attendees: 
+-** akila, anwen, aivan, syjer**  samuel, snehal
 
 
 # Daily Standups
