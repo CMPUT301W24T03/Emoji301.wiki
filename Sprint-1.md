@@ -1,5 +1,5 @@
 # Sprint Planning
-attendee: akila, anwen, aivan, syjer
+## Attendees: akila, anwen, aivan, syjer
 
 
 absentee: samuel, snehal
