@@ -24,6 +24,11 @@ Disucssion of the project and the requirements.
 - Syjer: Started on UI Layout. Planning to fill out whentomeet
 - Akila: General brainstorming. Planning to fill out whentomeet
 ## February 8, 2024 (Thursday)
+- Syjer:
+- Anwen:
+- Akila:
+- Aivan: 
+- Snehal: 
 ## February 9, 2024 (Friday)
 
 # Sprint Review & Retrospective
