@@ -4,7 +4,7 @@
 | ----------- | ----------- |
 | anwen1       | Anwen Li       |
 | dolor | Aivan Dolor      |
-| syjermel | Syjermel Asuncion |
+| syjermel | Syjer Mel Asuncion |
 | edirisin | Akilia Edirisinghe |
 | schan5 | Samuel Chang |
 |snehal1 | Snehal Ray |
