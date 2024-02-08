@@ -15,3 +15,4 @@
 ## February 8, 2024 (Thursday)
 ## February 9, 2024 (Friday)
 # Sprint Review
+- TA briefed about Sprint Planning, attendance and Project Part 2
