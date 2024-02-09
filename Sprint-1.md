@@ -35,7 +35,7 @@ Disucssion of the project and the requirements.
 - Akila: Creating a finalized draft for the User Stories. Planning on finishing User Stories
 - Aivan: Planning on reviewing Akila's User Stories before implementation. 
 - Anwen: Reviewed a portion of the completed user stories. Planning on reviewing Akila's User Stories before final implementation. 
-- Samuel: Planning on CRC cards 
+- Samuel: Reviewed a portion of the completed user stories. Planning on CRC cards once the User Stories are done to brainstorm classes needed for the porject 
 # Sprint Review & Retrospective
 ## Attendees
 - [x] Aivan 
