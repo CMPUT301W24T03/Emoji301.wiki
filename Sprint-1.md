@@ -4,7 +4,7 @@
 - [x] Akila
 - [x] Syjer 
 - [x] Anwen  
-- [ ] Samuel
+- [x] Samuel
 - [ ] Snehal
 ## Time Frame
 February 7, 2024 - February 9, 2024
