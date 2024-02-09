@@ -31,17 +31,18 @@ Disucssion of the project and the requirements.
 - Aivan: Discussed Check-In System and worked on Wiki. Work to implement the User Stories in the backlog. 
 - Snehal: Discussed Check-In System System and worked on Wiki.  Work to implement the User Stories in the backlog. 
 ## February 9, 2024 (Friday)
-**Attendees:** Aivan, Anwen, Akila
+**Attendees:** Aivan, Anwen, Akila, Samuel
 - Akila: Creating a finalized draft for the User Stories. Planning on finishing User Stories
 - Aivan: Planning on reviewing Akila's User Stories before implementation. 
 - Anwen: Reviewed a portion of the completed user stories. Planning on reviewing Akila's User Stories before final implementation. 
+- Samuel: Planning on CRC cards 
 # Sprint Review & Retrospective
 ## Attendees
 - [x] Aivan 
 - [x] Akila
 - [x] Syjer 
 - [x] Anwen  
-- [ ] Samuel
+- [x] Samuel
 - [ ] Snehal
 ## Completed Work
 - TA briefed about Sprint Planning, attendance and Project Part 2
