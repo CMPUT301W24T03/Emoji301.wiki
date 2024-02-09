@@ -7,7 +7,7 @@
 - [x] Samuel
 - [ ] Snehal
 ## Time Frame
-February 7, 2024 - February 9, 2024
+February 7, 2024 - February 14, 2024
 ## Discussion: 
 - How to do Sprint and Figma
 - Explored navigation graph for the app, logic behind the elements and the UI.
@@ -38,16 +38,12 @@ Disucssion of the project and the requirements.
 - Samuel: Reviewed a portion of the completed user stories. Planning on starting the CRC cards once the User Stories are done to brainstorm classes needed for the project.
 # Sprint Review & Retrospective
 ## Attendees
-- [x] Aivan 
-- [x] Akila
-- [x] Syjer 
-- [x] Anwen  
-- [x] Samuel
+- [ ] Aivan 
+- [ ] Akila
+- [ ] Syjer 
+- [ ] Anwen  
+- [ ] Samuel
 - [ ] Snehal
 ## Completed Work
-- TA briefed about Sprint Planning, attendance and Project Part 2
+
 ## Takeaways
-- Need to be more proactive in the future
-- Proper communication is key. Meetings should be scheduled and attended by all members
-- Split the work and assign tasks to each member to avoid overlapping and confusion
-- Meeting time must be decided and followed by all members
