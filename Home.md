@@ -6,7 +6,7 @@
 | dolor | Aivan Dolor      |
 | syjermel | Syjer Mel Asuncion |
 | edirisin | Akilia Edirisinghe |
-| schan5 | Samuel Chang |
+| schan5 | Samuel Chan |
 |snehal1 | Snehal Ray |
 
 # Project Milestones
