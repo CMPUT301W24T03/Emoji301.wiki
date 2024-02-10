@@ -5,7 +5,7 @@
 - [x] Syjer 
 - [x] Anwen  
 - [x] Samuel
-- [ ] Snehal
+- [x] Snehal
 ## Time Frame
 February 7, 2024 - February 14, 2024
 ## Discussion: 
@@ -37,6 +37,7 @@ Disucssion of the project and the requirements.
 - Anwen: Reviewed a portion of the completed user stories. Worked with Syjer for the UI mockups. Worked on Administrator user stories. Planning on reviewing Akila's User Stories before final implementation. 
 - Syjer: UI mockups for the storyboard sequences. 
 - Samuel: Reviewed a portion of the completed user stories. Planning on starting the CRC cards once the User Stories are done to brainstorm classes needed for the project.
+
 # Sprint Review & Retrospective
 ## Attendees
 - [ ] Aivan 
