@@ -40,7 +40,7 @@ Disucssion of the project and the requirements.
 ## February 12, 2024 (Monday)
 **Attendees:** Anwen, Aivan, Syjer
 - Anwen: Reviewed current completed user stories. Planning to finish reviewing before final implementation.
-- Aivan: 
+- Aivan: Reviewed current CRC, Storyboard and backlog. Planning on summarizing U.S for the storyboard
 - Syjer
 # Sprint Review & Retrospective
 ## Attendees
