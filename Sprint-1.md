@@ -39,7 +39,7 @@ Disucssion of the project and the requirements.
 - Samuel: Reviewed a portion of the completed user stories. Planning on starting the CRC cards once the User Stories are done to brainstorm classes needed for the project.
 ## February 12, 2024 (Monday)
 **Attendees:** Anwen, Aivan, Syjer
-- Anwen:
+- Anwen: Reviewed current completed user stories. Planning to finish reviewing before final implementation.
 - Aivan: 
 - Syjer
 # Sprint Review & Retrospective
