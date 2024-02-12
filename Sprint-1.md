@@ -38,7 +38,7 @@ Disucssion of the project and the requirements.
 - Syjer: UI mockups for the storyboard sequences. 
 - Samuel: Reviewed a portion of the completed user stories. Planning on starting the CRC cards once the User Stories are done to brainstorm classes needed for the project.
 ## February 12, 2024 (Monday)
-**Attendees:** Anwen, Aivan, Syjer
+**Attendees:** Anwen, Aivan, Syjer, Snehal
 - Anwen: Reviewed current completed user stories. Planning to finish reviewing before final implementation.
 - Aivan: Reviewed current CRC, Storyboard and backlog. Planning on summarizing U.S for the storyboard
 - Syjer
