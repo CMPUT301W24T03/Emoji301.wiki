@@ -41,7 +41,17 @@ Disucssion of the project and the requirements.
 **Attendees:** Anwen, Aivan, Syjer, Snehal
 - Anwen: Reviewed current completed user stories. Planning to finish reviewing before final implementation.
 - Aivan: Reviewed current CRC, Storyboard and backlog. Planning on summarizing U.S for the storyboard
-- Syjer
+- Syjer:
+- Akila:
+- Snehal
+- Samuel:
+## February 13, 2024 (Tuesday) 
+- Anwen: Reviewed US, updated the storyboard. Will review crc and storyboard when possible. 
+- Aivan:
+- Akila:
+- Samuel:
+- Snehal:
+- Syjer:
 # Sprint Review & Retrospective
 ## Attendees
 - [ ] Aivan 
