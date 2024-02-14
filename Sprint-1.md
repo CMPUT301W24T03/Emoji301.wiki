@@ -43,14 +43,14 @@ Disucssion of the project and the requirements.
 - Aivan: Reviewed current CRC, Storyboard and backlog. Planning on summarizing U.S for the storyboard
 - Syjer:
 - Akila:
-- Snehal
+- Snehal: Worked on the CRC Cards while also discussing changes made in the layout and storyboard.
 - Samuel:
 ## February 13, 2024 (Tuesday) 
 - Anwen: Reviewed US, updated the storyboard. Will review crc and storyboard when possible. 
 - Aivan:
 - Akila:
 - Samuel:
-- Snehal:
+- Snehal: Implemented changes to the CRC Cards after suggestions.
 - Syjer:
 # Sprint Review & Retrospective
 ## Attendees
