@@ -44,12 +44,12 @@ Disucssion of the project and the requirements.
 - Syjer:
 - Akila:
 - Snehal: Worked on the CRC Cards while also discussing changes made in the layout and storyboard.
-- Samuel:
+- Samuel: Worked on adjusting CRC cards
 ## February 13, 2024 (Tuesday) 
 - Anwen: Reviewed US, updated the storyboard. Will review crc and storyboard when possible. 
 - Aivan:
 - Akila:
-- Samuel:
+- Samuel: Worked on consolidating CRC cards to stream line classes
 - Snehal: Implemented changes to the CRC Cards after suggestions.
 - Syjer:
 # Sprint Review & Retrospective
