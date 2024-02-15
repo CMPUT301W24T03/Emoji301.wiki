@@ -51,7 +51,7 @@ Disucssion of the project and the requirements.
 - Akila:revising backlog to align with the figma and storyboard sequence(reviewing figma and storyboard sequenec as well)
 - Samuel: Worked on consolidating CRC cards to stream line classes
 - Snehal: Implemented changes to the CRC Cards after suggestions.
-- Syjer:
+- Syjer: Updated Figma boards and modified new functionalities.
 # Sprint Review & Retrospective
 ## Attendees
 - [ ] Aivan 
