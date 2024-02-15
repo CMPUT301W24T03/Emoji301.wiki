@@ -41,7 +41,7 @@ Disucssion of the project and the requirements.
 **Attendees:** Anwen, Aivan, Syjer, Snehal
 - Anwen: Reviewed current completed user stories. Planning to finish reviewing before final implementation.
 - Aivan: Reviewed current CRC, Storyboard and backlog. Planning on summarizing U.S for the storyboard
-- Syjer:
+- Syjer: Reviewed layout and updated storyboard.
 - Akila:creating a quick draft on classes needed for CRC on top of Snehal and samuel's work
 - Snehal: Worked on the CRC Cards while also discussing changes made in the layout and storyboard.
 - Samuel: Worked on adjusting CRC cards
