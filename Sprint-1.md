@@ -47,19 +47,27 @@ Disucssion of the project and the requirements.
 - Samuel: Worked on adjusting CRC cards
 ## February 13, 2024 (Tuesday) 
 - Anwen: Reviewed US, updated the storyboard. Will review crc and storyboard when possible. 
-- Aivan:
+- Aivan: Reviewed the storyboard in figma. Updated the storyboard.
 - Akila:revising backlog to align with the figma and storyboard sequence(reviewing figma and storyboard sequenec as well)
 - Samuel: Worked on consolidating CRC cards to stream line classes
 - Snehal: Implemented changes to the CRC Cards after suggestions.
 - Syjer: Updated Figma boards and modified new functionalities.
+## February 14, 2024 (Wednesday)
+- Aivan:
+- Anwen:
+- Akila:
+- Snehal:
+- Syjer:
+- Samuel:
 # Sprint Review & Retrospective
 ## Attendees
-- [ ] Aivan 
-- [ ] Akila
-- [ ] Syjer 
+- [x] Aivan 
+- [x] Akila
+- [x] Syjer 
 - [ ] Anwen  
-- [ ] Samuel
-- [ ] Snehal
+- [x] Samuel
+- [x] Snehal
 ## Completed Work
-
+- 
 ## Takeaways
+- 
