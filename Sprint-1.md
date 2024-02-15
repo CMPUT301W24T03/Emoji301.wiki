@@ -61,7 +61,9 @@ Disucssion of the project and the requirements.
 - [x] Samuel
 - [x] Snehal
 ## Completed Work
-- 
+- Discussed Backlog
+- Discussed User Interface Mockups and Storyboard Sequence
+- Discussed Objected-Oriented Analysis: CRC Cards
 ## Takeaways
 - Don't add User Stories without consulting other members. 
 - Make sure that everyone is caught up
