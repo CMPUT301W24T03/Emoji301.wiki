@@ -42,13 +42,13 @@ Disucssion of the project and the requirements.
 - Anwen: Reviewed current completed user stories. Planning to finish reviewing before final implementation.
 - Aivan: Reviewed current CRC, Storyboard and backlog. Planning on summarizing U.S for the storyboard
 - Syjer:
-- Akila:
+- Akila:creating a quick draft on classes needed for CRC on top of Snehal and samuel's work
 - Snehal: Worked on the CRC Cards while also discussing changes made in the layout and storyboard.
 - Samuel: Worked on adjusting CRC cards
 ## February 13, 2024 (Tuesday) 
 - Anwen: Reviewed US, updated the storyboard. Will review crc and storyboard when possible. 
 - Aivan:
-- Akila:
+- Akila:revising backlog to align with the figma and storyboard sequence(reviewing figma and storyboard sequenec as well)
 - Samuel: Worked on consolidating CRC cards to stream line classes
 - Snehal: Implemented changes to the CRC Cards after suggestions.
 - Syjer:
