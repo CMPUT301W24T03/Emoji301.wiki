@@ -52,13 +52,6 @@ Disucssion of the project and the requirements.
 - Samuel: Worked on consolidating CRC cards to stream line classes
 - Snehal: Implemented changes to the CRC Cards after suggestions.
 - Syjer: Updated Figma boards and modified new functionalities.
-## February 14, 2024 (Wednesday)
-- Aivan:
-- Anwen:
-- Akila:
-- Snehal:
-- Syjer:
-- Samuel:
 # Sprint Review & Retrospective
 ## Attendees
 - [x] Aivan 
@@ -70,4 +63,5 @@ Disucssion of the project and the requirements.
 ## Completed Work
 - 
 ## Takeaways
-- 
+- Don't add User Stories without consulting other members. 
+- Make sure that everyone is caught up
