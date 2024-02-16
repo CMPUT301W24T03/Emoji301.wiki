@@ -1,3 +1,4 @@
 # Object Oriented Analysis
 ## CRC Cards
-![CMPUT301 CRC](https://github.com/CMPUT301W24T03/Emoji301/assets/114104085/234b27f7-06d7-4601-a345-fbf16fa6cbda)
+
+![CMPUT301 CRC (1)](https://github.com/CMPUT301W24T03/Emoji301/assets/114104085/478b1a5c-597f-42c2-8754-02fb2753b552)
