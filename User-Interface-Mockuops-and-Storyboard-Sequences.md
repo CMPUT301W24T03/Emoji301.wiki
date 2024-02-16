@@ -3,12 +3,12 @@
 [Link to the UI](https://www.figma.com/file/kuGqLlUoOVnByZdmhrimDR/EmojiBrite?type=design&node-id=2-4&mode=design&t=GGQrvcwQOD9vugGp-0)
 # Storyboard Sequences
 ## Administrator (Part 3)
-![image](https://github.com/CMPUT301W24T03/Emoji301/assets/97413218/28f6b2ef-870a-4c7f-a1f8-f7175ea15177)
+![image](https://github.com/CMPUT301W24T03/Emoji301/assets/97413218/2e3d4fe0-c826-4d22-a0f6-e552e0a28a6e)
 ## Organizer (Part 2)
-![image](https://github.com/CMPUT301W24T03/Emoji301/assets/97413218/8ac3e00a-1ac1-4b21-9277-7b472c28de62)
+![image](https://github.com/CMPUT301W24T03/Emoji301/assets/97413218/2c4e5c3b-5420-4476-8584-dd5386f9fa02)
 ## Attendees (Part 1)
-![image](https://github.com/CMPUT301W24T03/Emoji301/assets/97413218/73b24b03-5762-4adf-9f40-4d5b394f1e21)
+![image](https://github.com/CMPUT301W24T03/Emoji301/assets/97413218/2990b7aa-a150-4f39-9fe2-b3286658af9e)  
 [Link](https://www.figma.com/file/kuGqLlUoOVnByZdmhrimDR/EmojiBrite?type=design&node-id=83-1244&mode=design&t=GGQrvcwQOD9vugGp-0)
 ## Full storyboard sequence
-![image](https://github.com/CMPUT301W24T03/Emoji301/assets/97413218/ba77e794-2107-435b-8569-b2e9882d1f3b)  
+![image](https://github.com/CMPUT301W24T03/Emoji301/assets/97413218/fb1ac0a9-a42a-4dff-b191-3daae038621b)  
 [Link](https://www.figma.com/file/kuGqLlUoOVnByZdmhrimDR/EmojiBrite?type=design&node-id=83-1244&mode=design&t=GGQrvcwQOD9vugGp-0)
