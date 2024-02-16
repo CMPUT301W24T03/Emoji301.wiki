@@ -10,3 +10,5 @@
 ![image](https://github.com/CMPUT301W24T03/Emoji301/assets/97413218/73b24b03-5762-4adf-9f40-4d5b394f1e21)
 [Link](https://www.figma.com/file/kuGqLlUoOVnByZdmhrimDR/EmojiBrite?type=design&node-id=83-1244&mode=design&t=GGQrvcwQOD9vugGp-0)
 ## Full storyboard sequence
+![image](https://github.com/CMPUT301W24T03/Emoji301/assets/97413218/ba77e794-2107-435b-8569-b2e9882d1f3b)  
+[Link](https://www.figma.com/file/kuGqLlUoOVnByZdmhrimDR/EmojiBrite?type=design&node-id=83-1244&mode=design&t=GGQrvcwQOD9vugGp-0)
