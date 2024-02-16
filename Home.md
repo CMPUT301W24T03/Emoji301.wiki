@@ -24,7 +24,7 @@
   - [Sprint Planning](https://github.com/CMPUT301W24T03/Emoji301/wiki/Sprint-1#sprint-planning)
   - [Daily Standups](https://github.com/CMPUT301W24T03/Emoji301/wiki/Sprint-1#daily-standups)
   - [Sprint Review & Retrospective](https://github.com/CMPUT301W24T03/Emoji301/wiki/Sprint-1#sprint-review--retrospective)
-- Sprint 2 (February 14, 2024 - February 21, 2024)
+- Sprint 2 (February 26, 2024 - March 1, 2024)
   - [Sprint Planning](https://github.com/CMPUT301W24T03/Emoji301/wiki/Sprint-2#sprint-planning)
   - [Daily Standups](https://github.com/CMPUT301W24T03/Emoji301/wiki/Sprint-2#daily-standups)
   - [Sprint Review & Retrospective](https://github.com/CMPUT301W24T03/Emoji301/wiki/Sprint-2#sprint-review--retrospective)
