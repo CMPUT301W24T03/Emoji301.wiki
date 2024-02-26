@@ -1,8 +1,42 @@
 # Sprint Planning
+## Attendees
+- [ ] Akila
+- [ ] Anwen
+- [ ] Syjer
+- [ ] Samuel
+- [ ] Snehal
+- [ ] Aivan
+# Time Frame
+February 26, 2024 - February 28, 2024
 # Daily Standups
-## February 12, 2024 (Monday)
-## February 13, 2024 (Tuesday)
-## February 14, 2024 (Wednesday)
-## February 15, 2024 (Thursday)
-## February 16, 2024 (Friday)
+## February 26, 2024 (Monday) 
+- Akila:
+- Aivan:
+- Anwen:
+- Samuel:
+- Snehal:
+- Syjer:
+## February 27, 2024 (Tuesday) 
+- Akila:
+- Aivan:
+- Anwen:
+- Samuel:
+- Snehal:
+- Syjer:
+## February 28, 2024 (Wednesday)
+- Akila:
+- Aivan:
+- Anwen:
+- Samuel:
+- Snehal:
+- Syjer:
 # Sprint Review & Retrospective
+## Attendees
+- [ ] Akila
+- [ ] Anwen
+- [ ] Syjer
+- [ ] Samuel
+- [ ] Snehal
+- [ ] Aivan
+## Completed Work
+## Takeaways
