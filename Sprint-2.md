@@ -8,6 +8,7 @@
 - [ ] Aivan
 ## Time Frame
 ## Discussion
+## Sprint Plan and Assignment
 February 26, 2024 - February 28, 2024
 # Daily Standups
 ## February 26, 2024 (Monday) 
