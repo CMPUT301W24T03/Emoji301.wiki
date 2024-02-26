@@ -6,7 +6,8 @@
 - [ ] Samuel
 - [ ] Snehal
 - [ ] Aivan
-# Time Frame
+## Time Frame
+## Discussion
 February 26, 2024 - February 28, 2024
 # Daily Standups
 ## February 26, 2024 (Monday) 
