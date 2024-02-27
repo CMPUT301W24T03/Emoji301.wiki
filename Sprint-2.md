@@ -9,6 +9,7 @@
 ## Time Frame
 February 26, 2024 - February 28, 2024
 ## Discussion
+- Everyone is busy with midterms so the activities will be somewhat sparse. 
 - Start with the database and the admin. 
 ## Sprint Plan and Assignment
 - Akila and Anwen will mainly do the backend implementation
