@@ -12,9 +12,9 @@ February 26, 2024 - February 28, 2024
 - Everyone is busy with midterms so the activities will be somewhat sparse. 
 - Start with the database and the admin. 
 ## Sprint Plan and Assignment
-- Akila and Anwen will mainly do the backend implementation
-- Aivan, Samuel and Snehal will mainly do the classes and try to connect it with the UI
-- Aivan and Syjer will focus on implementing most of the UI. 
+- Aivan, Akila and Samuel will be working towards the user profile part which includes creating and editing profiles
+- Snehal and Syjer will be working on the event part of the app
+- Anwen will be researching and working towards the QR code aspect of the app while also helping in both the users and events
 # Daily Standups
 ## February 26, 2024 (Monday) 
 - Akila:
