@@ -29,7 +29,7 @@
   - [Daily Standups](https://github.com/CMPUT301W24T03/Emoji301/wiki/Sprint-2#daily-standups)
   - [Sprint Review & Retrospective](https://github.com/CMPUT301W24T03/Emoji301/wiki/Sprint-2#sprint-review--retrospective)
 - Sprint 3 (March 4, 2024 - March 8, 2024)
-  - [Sprint Planning]()
-  - [Daily Standups]()
-  - [Sprint Review & Retrospective]()
+  - [Sprint Planning](https://github.com/CMPUT301W24T03/Emoji301/wiki/Sprint-3#sprint-planning)
+  - [Daily Standups](https://github.com/CMPUT301W24T03/Emoji301/wiki/Sprint-3#daily-standups)
+  - [Sprint Review & Retrospective](https://github.com/CMPUT301W24T03/Emoji301/wiki/Sprint-3#sprint-review--retrospective)
  
