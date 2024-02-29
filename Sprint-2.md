@@ -39,12 +39,12 @@ February 26, 2024 - February 28, 2024
 - Syjer: Modified Figma to include missing US. Will work on then feedback from TA with regards to certain US 
 # Sprint Review & Retrospective
 ## Attendees
-- [ ] Akila
-- [ ] Anwen
-- [ ] Syjer
-- [ ] Samuel
-- [ ] Snehal
-- [ ] Aivan
+- [x] Akila
+- [x] Anwen
+- [x] Syjer
+- [x] Samuel
+- [x] Snehal
+- [x] Aivan
 ## Completed Work
 - Member workload allocation. 
 - Organized aspects that require researched
