@@ -35,7 +35,7 @@ February 26, 2024 - February 28, 2024
 - Aivan:
 - Anwen:
 - Samuel:
-- Snehal:
+- Snehal: Started working on the event part of the app
 - Syjer:
 # Sprint Review & Retrospective
 ## Attendees
