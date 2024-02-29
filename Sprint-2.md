@@ -39,7 +39,7 @@ February 26, 2024 - March 1, 2024
 - Syjer: Modified Figma to include missing US. Will work on then feedback from TA with regards to certain US 
 ## February 29, 2024 (Thursday)
 - Akila:
-- Aivan:
+- Aivan: Prepared the Wiki for submission. Will update this more later on when necessary. In the meantime, will start on implementing the codes for some of Halfway checkpoint US
 - Anwen:
 - Anwen:
 - Samuel:
