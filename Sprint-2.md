@@ -7,7 +7,7 @@
 - [x] Snehal
 - [x] Aivan
 ## Time Frame
-February 26, 2024 - February 28, 2024
+February 26, 2024 - March 1, 2024
 ## Discussion
 - Everyone is busy with midterms so the activities will be somewhat sparse. 
 - Start with the database and the admin. 
@@ -37,6 +37,22 @@ February 26, 2024 - February 28, 2024
 - Samuel:
 - Snehal: Started working on the event part of the app
 - Syjer: Modified Figma to include missing US. Will work on then feedback from TA with regards to certain US 
+## February 29, 2024 (Thursday)
+- Akila:
+- Aivan:
+- Anwen:
+- Anwen:
+- Samuel:
+- Snehal:
+- Syjer: 
+## March 1, 2024 (Friday) 
+- Akila:
+- Aivan:
+- Anwen:
+- Anwen:
+- Samuel:
+- Snehal:
+- Syjer: 
 # Sprint Review & Retrospective
 ## Attendees
 - [x] Akila
