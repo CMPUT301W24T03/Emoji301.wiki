@@ -18,6 +18,10 @@
   - [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W24T03/Emoji301/wiki/User-Interface-Mockuops-and-Storyboard-Sequences)
   - [Object-Oriented Analysis: CRC Cards](https://github.com/CMPUT301W24T03/Emoji301/wiki/Object%E2%80%90Oriented-Analysis-and-CRC-cards)
 
+- Part 3
+  - [Project Backlog]()
+  - [User Interface Mockups and Storyboard Sequences]()
+  - [Objected-Oriented Analysis]()
 
 # Sprints
 - Sprint 1 (February 7, 2024 - February 14, 2024)
