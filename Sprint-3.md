@@ -25,4 +25,4 @@ March 4, 2024 - March 8, 2024
 - [ ] Snehal
 - [ ] Syjer
 ## Completed Work
-# Takeaways 
+## Takeaways 
