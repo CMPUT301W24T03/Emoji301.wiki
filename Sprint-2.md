@@ -1,11 +1,11 @@
 # Sprint Planning
 ## Attendees
-- [ ] Akila
-- [ ] Anwen
-- [ ] Syjer
-- [ ] Samuel
-- [ ] Snehal
-- [ ] Aivan
+- [x] Akila
+- [x] Anwen
+- [x] Syjer
+- [x] Samuel
+- [x] Snehal
+- [x] Aivan
 ## Time Frame
 February 26, 2024 - February 28, 2024
 ## Discussion
@@ -25,18 +25,18 @@ February 26, 2024 - February 28, 2024
 - Syjer:
 ## February 27, 2024 (Tuesday) 
 - Akila:
-- Aivan:
+- Aivan: Came up with ideas to present to other members with regards to the missing US for part 3. Will work on integrating the additional US to figma. 
 - Anwen:
 - Samuel:
 - Snehal:
 - Syjer:
 ## February 28, 2024 (Wednesday)
 - Akila:
-- Aivan:
-- Anwen:
+- Aivan: Modified Figma to include missing US. Working on Event part of the app as well as update the backlog to include the missing US for part 3
+- Anwen: Discussed how to integrate the missing US to what we currently have. Will be researching the QR code aspect. 
 - Samuel:
 - Snehal: Started working on the event part of the app
-- Syjer:
+- Syjer: Modified Figma to include missing US. Will work on then feedback from TA with regards to certain US 
 # Sprint Review & Retrospective
 ## Attendees
 - [ ] Akila
@@ -46,4 +46,9 @@ February 26, 2024 - February 28, 2024
 - [ ] Snehal
 - [ ] Aivan
 ## Completed Work
+- Member workload allocation. 
+- Organized aspects that require researched
 ## Takeaways
+- Organize workload based on US not MVC. 
+- Communicate changes more often. 
+- Ensure that everyone is doing as much of their part as possible. 
