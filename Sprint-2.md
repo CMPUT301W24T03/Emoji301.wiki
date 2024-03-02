@@ -43,7 +43,7 @@ February 26, 2024 - March 1, 2024
 - Anwen:
 - Anwen:
 - Samuel:
-- Snehal:
+- Snehal: Implemented Event Adapter
 - Syjer: 
 ## March 1, 2024 (Friday) 
 - Akila:
@@ -51,7 +51,7 @@ February 26, 2024 - March 1, 2024
 - Anwen:
 - Anwen:
 - Samuel:
-- Snehal:
+- Snehal: Implemented the Add Event Fragment and connected all the 4 classes for the events. Progress? Everything works besides the gallery implementation
 - Syjer: 
 # Sprint Review & Retrospective
 ## Attendees
