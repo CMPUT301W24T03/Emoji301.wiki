@@ -15,8 +15,8 @@
 
 - Part 2
   - [Project Backlog](https://github.com/orgs/CMPUT301W24T03/projects/6)
-  - [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W24T03/Emoji301/wiki/User-Interface-Mockuops-and-Storyboard-Sequences)
-  - [Object-Oriented Analysis: CRC Cards](https://github.com/CMPUT301W24T03/Emoji301/wiki/Object%E2%80%90Oriented-Analysis-and-CRC-cards)
+  - [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W24T03/Emoji301/wiki/Part-2:-User-Interface-Mockuops-and-Storyboard-Sequences)
+  - [Object-Oriented Analysis: CRC Cards](https://github.com/CMPUT301W24T03/Emoji301/wiki/Part-2:-Object%E2%80%90Oriented-Analysis-and-CRC-cards)
 
 - Part 3
   - [Project Backlog](https://github.com/orgs/CMPUT301W24T03/projects/6)
