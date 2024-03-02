@@ -47,7 +47,7 @@ February 26, 2024 - March 1, 2024
 - Syjer: 
 ## March 1, 2024 (Friday) 
 - Akila:
-- Aivan:
+- Aivan: Looked over how nav_graphs generally work. Will start on the UI and nav graphs of some of the US that has been assigned to me 
 - Anwen:
 - Anwen:
 - Samuel:
