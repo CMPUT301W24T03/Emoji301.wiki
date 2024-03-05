@@ -64,6 +64,7 @@ February 26, 2024 - March 1, 2024
 ## Completed Work
 - Member workload allocation. 
 - Organized aspects that require researched
+- Completion of the creation and display of events while finishing 01.04.01
 ## Takeaways
 - Organize workload based on US not MVC. 
 - Communicate changes more often. 
