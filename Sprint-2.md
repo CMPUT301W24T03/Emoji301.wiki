@@ -34,7 +34,7 @@ February 26, 2024 - March 1, 2024
 - Akila:
 - Aivan: Modified Figma to include missing US. Working on Event part of the app as well as update the backlog to include the missing US for part 3
 - Anwen: Discussed how to integrate the missing US to what we currently have. Will be researching the QR code aspect. 
-- Samuel:
+- Samuel: Working on the profile/login part of the app. Will be updating CRC cards.
 - Snehal: Started working on the event part of the app
 - Syjer: Modified Figma to include missing US. Will work on then feedback from TA with regards to certain US 
 ## February 29, 2024 (Thursday)
