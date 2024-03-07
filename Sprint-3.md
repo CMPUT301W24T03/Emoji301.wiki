@@ -20,7 +20,7 @@ March 4, 2024 - March 8, 2024
 ## March 5, 2024 (Tuesday)
 - Aivan: Created the 3 fragments for when the user isnt in the database as well as the navgraph for it. Will finish up the logic for it
 ## March 6, 2024 (Wednesday)
-- Aivan: Created the AccountCreationActivity.java that will host the 3 fragments. Will work on updating implementing some testcase with intent as well as fragment-fragment interactions. 
+- Aivan: Created the AccountCreationActivity.java that will host the 3 fragments. Will work on implementing some testcase with intent as well as fragment-fragment interactions. 
 ## March 7, 2024 (Thursday)
 ## March 8, 2024 (Friday)
 # Sprint Review & Retrospective
