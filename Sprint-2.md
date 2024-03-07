@@ -19,14 +19,14 @@ February 26, 2024 - March 1, 2024
 ## February 26, 2024 (Monday) 
 - Akila:
 - Aivan: Worked a bit on the UI. Will try to implement a UI draft for the rest of the admin UI
-- Anwen:
+- Anwen: Catching up on work in other classes.
 - Samuel:
 - Snehal:
 - Syjer:
 ## February 27, 2024 (Tuesday) 
 - Akila:
 - Aivan: Came up with ideas to present to other members with regards to the missing US for part 3. Will work on integrating the additional US to figma. 
-- Anwen:
+- Anwen: Catching up on work in other classes.
 - Samuel:
 - Snehal:
 - Syjer:
@@ -40,7 +40,7 @@ February 26, 2024 - March 1, 2024
 ## February 29, 2024 (Thursday)
 - Akila:
 - Aivan: Prepared the Wiki for submission. Will update this more later on when necessary. In the meantime, will start on implementing the codes for some of Halfway checkpoint US
-- Anwen:
+- Anwen: Researched a bit of QR code functionalties.
 - Anwen:
 - Samuel:
 - Snehal: Implemented Event Adapter, a demo UI for the adapter and add Event Fragment
@@ -48,7 +48,7 @@ February 26, 2024 - March 1, 2024
 ## March 1, 2024 (Friday) 
 - Akila:
 - Aivan: Looked over how nav_graphs generally work. Will start on the UI and nav graphs of some of the US that has been assigned to me 
-- Anwen:
+- Anwen: Catching up on work in other classes.
 - Anwen:
 - Samuel:
 - Snehal: Implemented the Add Event Fragment Class and connected all the 4 classes for the events. Progress? Everything works besides the gallery implementation. 
