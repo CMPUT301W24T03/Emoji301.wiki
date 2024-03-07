@@ -20,14 +20,14 @@ February 26, 2024 - March 1, 2024
 - Akila:
 - Aivan: Worked a bit on the UI. Will try to implement a UI draft for the rest of the admin UI
 - Anwen: Catching up on work in other classes.
-- Samuel:
+- Samuel: Recovering from sickness and catching up.
 - Snehal:
 - Syjer:
 ## February 27, 2024 (Tuesday) 
 - Akila:
 - Aivan: Came up with ideas to present to other members with regards to the missing US for part 3. Will work on integrating the additional US to figma. 
 - Anwen: Catching up on work in other classes.
-- Samuel:
+- Samuel: Catching up on other classes.
 - Snehal:
 - Syjer:
 ## February 28, 2024 (Wednesday)
