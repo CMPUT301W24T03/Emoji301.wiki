@@ -28,8 +28,9 @@ March 4, 2024 - March 8, 2024
 - Snehal: Implemented the display part of the event. Organizers can click on their event and can have a whole overview of it. Assisted in uploading images functionalities and discussed future plans. Also implemented a temporary class to bring hashmaps such that we can use it to navigate to the event ID and display screen
 ## March 7, 2024 (Thursday) - 
 - Snehal: Modified the UI. Implemented a system of accessing QR Codes. Created a system where users can upload QR codes as well as share it. Sharing can be done through email where there is an automated subject and message. Started contributing towards UML diagrams. Modified CRC Cards. Wrote UI test cases. Helped in developing more test cases for the users. Added Anwen's feature of generating QR code into the activity I created earlier. 
-- Anwen: Finished implementation of QR generation for check in. Working to finish event QR generation.
+- Anwen: Finished implementation of QR generation for check in.
 ## March 8, 2024 (Friday)
+- Anwen: Implemented JavaDocs for generateQR function
 # Sprint Review & Retrospective
 ## Attendees
 - [x] Akila
