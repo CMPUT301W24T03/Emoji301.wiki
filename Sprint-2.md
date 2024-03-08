@@ -22,14 +22,14 @@ February 26, 2024 - March 1, 2024
 - Anwen: Catching up on work in other classes.
 - Samuel: Recovering from sickness and catching up.
 - Snehal:
-- Syjer:
+- Syjer: Catching up on other classes.
 ## February 27, 2024 (Tuesday) 
 - Akila:
 - Aivan: Came up with ideas to present to other members with regards to the missing US for part 3. Will work on integrating the additional US to figma. 
 - Anwen: Catching up on work in other classes.
 - Samuel: Catching up on other classes.
 - Snehal:
-- Syjer:
+- Syjer: Catching up on other classes.
 ## February 28, 2024 (Wednesday)
 - Akila:
 - Aivan: Modified Figma to include missing US. Working on Event part of the app as well as update the backlog to include the missing US for part 3
@@ -44,7 +44,7 @@ February 26, 2024 - March 1, 2024
 - Anwen:
 - Samuel: Working on profile/login.
 - Snehal: Implemented Event Adapter, a demo UI for the adapter and add Event Fragment
-- Syjer: 
+- Syjer: Worked on event homepage xml
 ## March 1, 2024 (Friday) 
 - Akila:
 - Aivan: Looked over how nav_graphs generally work. Will start on the UI and nav graphs of some of the US that has been assigned to me 
@@ -52,7 +52,7 @@ February 26, 2024 - March 1, 2024
 - Anwen:
 - Samuel: Catching up on other classes.
 - Snehal: Implemented the Add Event Fragment Class and connected all the 4 classes for the events. Progress? Everything works besides the gallery implementation. 
-- Syjer: 
+- Syjer: Worked on event details xml
 # Sprint Review & Retrospective
 ## Attendees
 - [x] Akila
