@@ -20,6 +20,7 @@ March 4, 2024 - March 8, 2024
 - Aivan: Created a database template and some implementation on how to add/remove. Will look into separating activities vs fragments
 - Anwen: Researched more on QR codes (scanning and getting location).
 - Syjer: Updated the event xml files based on some changes that are made.
+- Snehal: discussed among the groups and fixed more of the events section
 ## March 5, 2024 (Tuesday)
 -akila : implemented anonymous sign in using firestore. started on working on auto generating images based on username
 - Aivan: Created the 3 fragments for when the user isnt in the database as well as the navgraph for it. Will finish up the logic for it
