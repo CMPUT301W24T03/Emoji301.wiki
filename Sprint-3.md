@@ -44,6 +44,7 @@ March 4, 2024 - March 8, 2024
 - akila: modified upload to work however no success in passing it to eventhome because it is taking too much resources
 - Syjer: Finished the UML diagram, updated figma and updated the button in the event details.
 - Anwen: Implemented JavaDocs for generateQR function. Event QR generation requires intent from adding events.
+- Snehal: Fixed issues related to unit testing, implementing generated profile pics into the home page, fixed edit profiles problems. Completed CRC cards and helped in UML
 # Sprint Review & Retrospective
 ## Attendees
 - [x] Akila
