@@ -21,10 +21,13 @@ March 4, 2024 - March 8, 2024
 ## March 5, 2024 (Tuesday)
 - Aivan: Created the 3 fragments for when the user isnt in the database as well as the navgraph for it. Will finish up the logic for it
 - Anwen: Pair programmed with Akila. Helped out with Github issues with others.
+-Snehal: Fixing some more bugs and looking into sharing implementation of QR Code
 ## March 6, 2024 (Wednesday)
 - Aivan: Created the AccountCreationActivity.java that will host the 3 fragments. Will work on implementing some testcase with intent as well as fragment-fragment interactions.
 - Anwen: Paired programmed with Akila on login (mostly debugging).
-## March 7, 2024 (Thursday)
+-Snehal: Implemented the display part of the event. Organizers can click on their event and can have a whole overview of it. Assisted in uploading images functionalities and discussed future plans. Also implemented a temporary class to bring hashmaps such that we can use it to navigate to the event ID and display screen
+## March 7, 2024 (Thursday) - 
+- Snehal: Modified the UI. Implemented a system of accessing QR Codes. Created a system where users can upload QR codes as well as share it. Sharing can be done through email where there is an automated subject and message. Started contributing towards UML diagrams. Modified CRC Cards. Wrote UI test cases. Helped in developing more test cases for the users. Added Anwen's feature of generating QR code into the activity I created earlier. 
 ## March 8, 2024 (Friday)
 # Sprint Review & Retrospective
 ## Attendees
