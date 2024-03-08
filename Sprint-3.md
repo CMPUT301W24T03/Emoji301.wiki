@@ -9,6 +9,8 @@
 ## Time Frame
 March 4, 2024 - March 8, 2024
 ## Discussion
+- Try to implement as much of the required stuff as possible before Friday 4pm.
+- Use voice call in discord server if you need assistance. 
 # Sprint Plan and Assignment
 - Plan: Group certain US into events and profile and allocate members to them
 - assign a member to research qrcode, database, etc. The rest will try to get the logic stuff working so that research stuff can be implemented properly
