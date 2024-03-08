@@ -47,6 +47,7 @@ March 4, 2024 - March 8, 2024
 - Syjer: Finished the UML diagram, updated figma and updated the button in the event details.
 - Anwen: Implemented JavaDocs for generateQR function. Event QR generation requires intent from adding events.
 - Snehal: Fixed issues related to unit testing, implementing generated profile pics into the home page, fixed edit profiles problems. Completed CRC cards and helped in UML
+- Aivan: Created testcases. Although FragmentTest does not work well. Modded gradle to allow javadocs generation. Will see if I can add more javadocs for the missing one.
 # Sprint Review & Retrospective
 ## Attendees
 - [x] Akila
