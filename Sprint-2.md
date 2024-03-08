@@ -42,7 +42,7 @@ February 26, 2024 - March 1, 2024
 - Aivan: Prepared the Wiki for submission. Will update this more later on when necessary. In the meantime, will start on implementing the codes for some of Halfway checkpoint US
 - Anwen: Researched a bit of QR code functionalties.
 - Anwen:
-- Samuel:
+- Samuel: Working on profile/login.
 - Snehal: Implemented Event Adapter, a demo UI for the adapter and add Event Fragment
 - Syjer: 
 ## March 1, 2024 (Friday) 
@@ -50,7 +50,7 @@ February 26, 2024 - March 1, 2024
 - Aivan: Looked over how nav_graphs generally work. Will start on the UI and nav graphs of some of the US that has been assigned to me 
 - Anwen: Catching up on work in other classes.
 - Anwen:
-- Samuel:
+- Samuel: Catching up on other classes.
 - Snehal: Implemented the Add Event Fragment Class and connected all the 4 classes for the events. Progress? Everything works besides the gallery implementation. 
 - Syjer: 
 # Sprint Review & Retrospective
