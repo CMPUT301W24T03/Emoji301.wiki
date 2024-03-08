@@ -41,7 +41,6 @@ February 26, 2024 - March 1, 2024
 - Akila:
 - Aivan: Prepared the Wiki for submission. Will update this more later on when necessary. In the meantime, will start on implementing the codes for some of Halfway checkpoint US
 - Anwen: Researched a bit of QR code functionalties.
-- Anwen:
 - Samuel: Working on profile/login.
 - Snehal: Implemented Event Adapter, a demo UI for the adapter and add Event Fragment
 - Syjer: Worked on event homepage xml
