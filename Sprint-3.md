@@ -21,23 +21,27 @@ March 4, 2024 - March 8, 2024
 - Anwen: Researched more on QR codes (scanning and getting location).
 - Syjer: Updated the event xml files based on some changes that are made.
 ## March 5, 2024 (Tuesday)
+-akila : implemented anonymous sign in using firestore. started on working on auto generating images based on username
 - Aivan: Created the 3 fragments for when the user isnt in the database as well as the navgraph for it. Will finish up the logic for it
 - Anwen: Pair programmed with Akila. Helped out with Github issues with others.
 - Samuel: Midterm. Worked on edit profile and removal of image in the image
 -Snehal: Fixing some more bugs and looking into sharing implementation of QR Code
 - Syjer: Fixed some constraints issues in event xml.
 ## March 6, 2024 (Wednesday)
+-akila: implementing autogenerating image plus trying to transfer objects between fragments
 - Aivan: Created the AccountCreationActivity.java that will host the 3 fragments. Will work on implementing some testcase with intent as well as fragment-fragment interactions.
 - Samuel: Worked on bugs, fixed edit profile and pushed to development.
 - Anwen: Paired programmed with Akila on login (mostly debugging).
 - Snehal: Implemented the display part of the event. Organizers can click on their event and can have a whole overview of it. Assisted in uploading images functionalities and discussed future plans. Also implemented a temporary class to bring hashmaps such that we can use it to navigate to the event ID and display screen
 - Syjer: Made Qr pages xml
 ## March 7, 2024 (Thursday) - 
+- akila: debugging login activity and trying to fix errors like overloaded main threads and stuff
 - Snehal: Modified the UI. Implemented a system of accessing QR Codes. Created a system where users can upload QR codes as well as share it. Sharing can be done through email where there is an automated subject and message. Started contributing towards UML diagrams. Modified CRC Cards. Wrote UI test cases. Helped in developing more test cases for the users. Added Anwen's feature of generating QR code into the activity I created earlier. 
 - Samuel: Worked on bugs. Adjusted CRC cards, and worked on users UML.
 - Anwen: Finished implementation of QR generation for check in. Event QR generation requires intent from adding events.
 - Syjer: Worked on event testing and uml diagram.
 ## March 8, 2024 (Friday)
+- akila: modified upload to work however no success in passing it to eventhome because it is taking too much resources
 - Syjer: Finished the UML diagram, updated figma and updated the button in the event details.
 - Anwen: Implemented JavaDocs for generateQR function. Event QR generation requires intent from adding events.
 # Sprint Review & Retrospective
