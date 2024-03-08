@@ -22,6 +22,8 @@
   - [Project Backlog](https://github.com/orgs/CMPUT301W24T03/projects/6)
   - [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W24T03/Emoji301/wiki/Part-3:-User-Interface-Mockups-and-Storyboard-Sequences)
   - [Objected-Oriented Analysis](https://github.com/CMPUT301W24T03/Emoji301/wiki/Part-3:-Object%E2%80%90Oriented-Analysis-and-CRC-cards)
+  - [UML]
+
 
 # Sprints
 - Sprint 1 (February 7, 2024 - February 14, 2024)
@@ -35,6 +37,4 @@
 - Sprint 3 (March 4, 2024 - March 8, 2024)
   - [Sprint Planning](https://github.com/CMPUT301W24T03/Emoji301/wiki/Sprint-3#sprint-planning)
   - [Daily Standups](https://github.com/CMPUT301W24T03/Emoji301/wiki/Sprint-3#daily-standups)
-  - [Sprint Review & Retrospective](https://github.com/CMPUT301W24T03/Emoji301/wiki/Sprint-3#sprint-review--retrospective)
-  - [UML]
- 
+  - [Sprint Review & Retrospective](https://github.com/CMPUT301W24T03/Emoji301/wiki/Sprint-3#sprint-review--retrospective) 
