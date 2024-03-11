@@ -3,7 +3,7 @@
 ## Time Frame
 March 11, 2024 to March 15, 2024
 ## Discussion 
-# Sprint Plan and Assignment
+## Sprint Plan and Assignment
 # Daily Standups
 ## March 11, 2024 (Monday)
 ## March 12, 2024 (Tuesday)
