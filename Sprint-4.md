@@ -17,7 +17,7 @@ March 11, 2024 to March 15, 2024
 - Syjer:
 - Samuel:
 - Snehal:
-- Aivan:
+- Aivan: Studying for a midterm. Will finish up javadocs and add more tests for the 3 fragments
 ## March 12, 2024 (Tuesday)
 - Akila:
 - Anwen:
