@@ -38,7 +38,7 @@ March 4, 2024 - March 8, 2024
 - Anwen: Paired programmed with Akila on login (mostly debugging).
 - Snehal: Implemented the display part of the event. Organizers can click on their event and can have a whole overview of it. Assisted in uploading images functionalities and discussed future plans. Also implemented a temporary class to bring hashmaps such that we can use it to navigate to the event ID and display screen
 - Syjer: Made Qr pages xml
-## March 7, 2024 (Thursday) - 
+## March 7, 2024 (Thursday)  
 - akila: debugging login activity and trying to fix errors like overloaded main threads and stuff
 - Snehal: Modified the UI. Implemented a system of accessing QR Codes. Created a system where users can upload QR codes as well as share it. Sharing can be done through email where there is an automated subject and message. Started contributing towards UML diagrams. Modified CRC Cards. Wrote UI test cases. Helped in developing more test cases for the users. Added Anwen's feature of generating QR code into the activity I created earlier. 
 - Samuel: Worked on bugs. Adjusted CRC cards, and worked on users UML.
