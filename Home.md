@@ -24,6 +24,7 @@
   - [Objected-Oriented Analysis](https://github.com/CMPUT301W24T03/Emoji301/wiki/Part-3:-Object%E2%80%90Oriented-Analysis-and-CRC-cards)
   - [UML](https://github.com/CMPUT301W24T03/Emoji301/wiki/Part-3:-UML-Diagrams)
 
+- Part 4
 
 # Sprints
 - Sprint 1 (February 7, 2024 - February 14, 2024)
