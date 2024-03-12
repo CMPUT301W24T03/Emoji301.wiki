@@ -1,15 +1,23 @@
 # Sprint Planning
 ## Attendees
-- [ ] Akila
-- [ ] Aivan
-- [ ] Anwen
-- [ ] Samuel
-- [ ] Snehal
-- [ ] Syjer
+- [x] Akila
+- [x] Aivan
+- [x] Anwen
+- [x] Samuel
+- [x] Snehal
+- [x] Syjer
 ## Time Frame
 March 11, 2024 to March 15, 2024
+
 ## Discussion 
+- How the demo would go. 
+- Addressed and fixed some bugs 
+
 ## Sprint Plan and Assignment
+- Get the rest of the US done for the Attendees and Organizers. 
+- Ensure that we provide tests for the code we do.
+- Aivan will be researching how do to the notification stuff 01.03.01 and 02.03.01
+
 # Daily Standups
 ## March 11, 2024 (Monday)
 - Akila:
@@ -24,7 +32,7 @@ March 11, 2024 to March 15, 2024
 - Syjer:
 - Samuel:
 - Snehal:
-- Aivan:
+- Aivan: Working on the 3 fragments test. Will try to finish it up and then start on implementing notifications. 
 ## March 13, 2024 (Wednesday)
 - Akila:
 - Anwen:
