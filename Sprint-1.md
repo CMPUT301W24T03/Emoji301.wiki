@@ -58,7 +58,7 @@ Disucssion of the project and the requirements.
 - [x] Aivan 
 - [x] Akila
 - [x] Syjer 
-- [ ] Anwen  
+- [x] Anwen  
 - [x] Samuel
 - [x] Snehal
 ## Completed Work
