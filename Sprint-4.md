@@ -20,14 +20,14 @@ March 11, 2024 to March 15, 2024
 
 # Daily Standups
 ## March 11, 2024 (Monday)
-- Akila:
+- Akila:started working on profile activity to implement database part
 - Anwen: Researched more on geo-tagging for QR check-in. I found out that we only need to have location permissions enabled.
 - Syjer:
 - Samuel:
 - Snehal:
 - Aivan: Studying for a midterm. Will finish up javadocs and add more tests for the 3 fragments
 ## March 12, 2024 (Tuesday)
-- Akila:
+- Akila: ended up heavily modifying profile activity to upload images properly, add to database, switch from main activity to event home if user has created an account already, removing images
 - Anwen: Catching up on coursework.
 - Syjer:
 - Samuel:
