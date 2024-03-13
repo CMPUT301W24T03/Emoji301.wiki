@@ -21,21 +21,21 @@ March 11, 2024 to March 15, 2024
 # Daily Standups
 ## March 11, 2024 (Monday)
 - Akila:
-- Anwen:
+- Anwen: Researched more on geo-tagging for QR check-in. I found out that we only need to have location permissions enabled.
 - Syjer:
 - Samuel:
 - Snehal:
 - Aivan: Studying for a midterm. Will finish up javadocs and add more tests for the 3 fragments
 ## March 12, 2024 (Tuesday)
 - Akila:
-- Anwen:
+- Anwen: Catching up on coursework.
 - Syjer:
 - Samuel:
 - Snehal:
 - Aivan: Working on the 3 fragments test. Will try to finish it up and then start on implementing notifications. 
 ## March 13, 2024 (Wednesday)
 - Akila:
-- Anwen:
+- Anwen: Catching up on coursework.
 - Syjer:
 - Samuel:
 - Snehal:
