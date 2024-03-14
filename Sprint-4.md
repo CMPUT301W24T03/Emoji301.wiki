@@ -39,7 +39,7 @@ March 11, 2024 to March 15, 2024
 - Syjer:
 - Samuel:
 - Snehal:
-- Aivan:
+- Aivan: Looked for solutions for the failed fragment test. Will look for a resolution or a work-around to the problem. 
 ## March 14, 2024 (Thursday)
 - Akila:
 - Anwen:
