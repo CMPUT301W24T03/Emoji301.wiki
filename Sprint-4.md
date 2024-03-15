@@ -53,7 +53,7 @@ March 11, 2024 to March 15, 2024
 - Syjer:
 - Samuel:
 - Snehal:
-- Aivan:
+- Aivan: Catching up on other courses.
 # Sprint Review & Retrospective
 ## Attendees
 - [ ] Akila
