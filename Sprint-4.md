@@ -56,11 +56,15 @@ March 11, 2024 to March 15, 2024
 - Aivan: Catching up on other courses.
 # Sprint Review & Retrospective
 ## Attendees
-- [ ] Akila
-- [ ] Aivan
-- [ ] Anwen
-- [ ] Samuel
-- [ ] Snehal
-- [ ] Syjer
+- [x] Akila
+- [x] Aivan
+- [x] Anwen
+- [x] Samuel
+- [x] Snehal
+- [x] Syjer
 ## Completed Work
+- Demoed the main branch 
+- Received feedbacks from TA
 ## Takeaways
+- Make some parts more User friendly. (will require updating the figma as well)
+- Get more US done. 
