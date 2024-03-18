@@ -43,3 +43,7 @@
   - [Sprint Planning](https://github.com/CMPUT301W24T03/Emoji301/wiki/Sprint-4#sprint-planning)
   - [Daily Standups](https://github.com/CMPUT301W24T03/Emoji301/wiki/Sprint-4#daily-standups)
   - [Sprint Review & Retrospective](https://github.com/CMPUT301W24T03/Emoji301/wiki/Sprint-4#sprint-review--retrospective)
+- Sprint 5 (March 18, 2024 - March 22, 2024)
+  - [Sprint Planning](https://github.com/CMPUT301W24T03/Emoji301/wiki/Sprint-5#sprint-planning)
+  - [Daily Standups](https://github.com/CMPUT301W24T03/Emoji301/wiki/Sprint-5#daily-standups)
+  - [Sprint Review & Retrospective](https://github.com/CMPUT301W24T03/Emoji301/wiki/Sprint-5#sprint-review--retrospective)
