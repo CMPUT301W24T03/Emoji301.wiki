@@ -23,7 +23,7 @@ March 18, 2024 to March 22, 2024
 - Aivan: 
 ## March 19, 2024 (Tuesday)
 - Akila:
-- Anwen: Started implementation of QR scanning.
+- Anwen: Started implementation on QR scanning.
 - Syjer: Updated Figma and started implementing google maps in the project.
 - Samuel:
 - Snehal:
