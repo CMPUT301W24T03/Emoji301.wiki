@@ -24,7 +24,7 @@ March 18, 2024 to March 22, 2024
 ## March 19, 2024 (Tuesday)
 - Akila:
 - Anwen: 
-- Syjer:
+- Syjer: Updated Figma and started implementing google maps in the project.
 - Samuel:
 - Snehal:
 - Aivan:
