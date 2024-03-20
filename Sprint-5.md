@@ -10,31 +10,36 @@
 March 18, 2024 to March 22, 2024
 
 ## Discussion 
+- Grouped the rest of US and distributed the workload. 
 
 ## Sprint Plan and Assignment
-
+- Anwen will be working on qr check in and event including the scanning part since they are interconnected. 
+- Snehal will be working on sign up and then helping Anwen and Syjer later
+- Akila and Samuel will be doing the admin. 
+- Aivan will be doing the notifications
+- Syjer will be doing geolocations. 
 # Daily Standups
 ## March 18, 2024 (Monday)
-- Akila:
+- Akila: 
 - Anwen: Catching up on coursework, midterm on Tuesday.
 - Syjer:
 - Samuel:
 - Snehal:
-- Aivan: 
+- Aivan: started on notifications locally. Will see if it can be pushed this week
 ## March 19, 2024 (Tuesday)
 - Akila:
 - Anwen: Started implementation on QR scanning.
 - Syjer: Updated Figma and started implementing google maps in the project.
 - Samuel:
 - Snehal:
-- Aivan:
+- Aivan: Worked on other projects. Will watch videos on notifications
 ## March 20, 2024 (Wednesday)
 - Akila:
 - Anwen: Finished QR scanning.
 - Syjer:
 - Samuel:
 - Snehal:
-- Aivan:
+- Aivan: Will implement the button logic Snehal wanted
 ## March 21, 2024 (Thursday)
 - Akila:
 - Anwen:
