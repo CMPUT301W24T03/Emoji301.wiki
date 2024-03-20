@@ -16,21 +16,21 @@ March 18, 2024 to March 22, 2024
 # Daily Standups
 ## March 18, 2024 (Monday)
 - Akila:
-- Anwen: 
+- Anwen: Catching up on coursework, midterm on Tuesday.
 - Syjer:
 - Samuel:
 - Snehal:
 - Aivan: 
 ## March 19, 2024 (Tuesday)
 - Akila:
-- Anwen: 
+- Anwen: Started implementation of QR scanning.
 - Syjer: Updated Figma and started implementing google maps in the project.
 - Samuel:
 - Snehal:
 - Aivan:
 ## March 20, 2024 (Wednesday)
 - Akila:
-- Anwen: 
+- Anwen: Finished QR scanning.
 - Syjer:
 - Samuel:
 - Snehal:
