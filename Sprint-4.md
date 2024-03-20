@@ -42,14 +42,14 @@ March 11, 2024 to March 15, 2024
 - Aivan: Looked for solutions for the failed fragment test. Will look for a resolution or a work-around to the problem. 
 ## March 14, 2024 (Thursday)
 - Akila:
-- Anwen:
+- Anwen: More research on QR scanning was done.
 - Syjer:
 - Samuel:
 - Snehal:
 - Aivan:
 ## March 15, 2024 (Friday)
 - Akila:
-- Anwen:
+- Anwen: Catching up on coursework.
 - Syjer:
 - Samuel:
 - Snehal:
