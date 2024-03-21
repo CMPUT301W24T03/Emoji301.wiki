@@ -1,10 +1,10 @@
 # Sprint Planning
 ## Attendees
-- [ ] Akila
-- [ ] Aivan
-- [ ] Anwen
+- [x] Akila
+- [x] Aivan
+- [x] Anwen
 - [ ] Samuel
-- [ ] Snehal
+- [x] Snehal
 - [ ] Syjer
 ## Time Frame
 March 18, 2024 to March 22, 2024
