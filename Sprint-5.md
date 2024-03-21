@@ -5,7 +5,7 @@
 - [x] Anwen
 - [ ] Samuel
 - [x] Snehal
-- [ ] Syjer
+- [x] Syjer
 ## Time Frame
 March 18, 2024 to March 22, 2024
 
