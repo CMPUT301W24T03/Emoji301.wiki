@@ -39,7 +39,7 @@ March 18, 2024 to March 22, 2024
 - Syjer:
 - Samuel:
 - Snehal:
-- Aivan: Will implement the button logic Snehal wanted
+- Aivan: Finished template for 2 fragments for signedup and checkedin. Just need customarrayadatapter, content.xml and the data 
 ## March 21, 2024 (Thursday)
 - Akila:
 - Anwen:
