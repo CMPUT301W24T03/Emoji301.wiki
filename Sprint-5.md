@@ -36,7 +36,7 @@ March 18, 2024 to March 22, 2024
 ## March 20, 2024 (Wednesday)
 - Akila:
 - Anwen: Finished QR scanning.
-- Syjer:
+- Syjer: Worked on the map(already have an activity and the map is working) and did some updates on the Figma
 - Samuel:
 - Snehal:
 - Aivan: Finished template for 2 fragments for signedup and checkedin. Just need customarrayadatapter, content.xml and the data 
