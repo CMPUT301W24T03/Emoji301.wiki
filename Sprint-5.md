@@ -50,7 +50,7 @@ March 18, 2024 to March 22, 2024
 ## March 22, 2024 (Friday)
 - Akila:
 - Anwen: 
-- Syjer:
+- Syjer: Updated Figma QR buttons to every event detail page.
 - Samuel:
 - Snehal:
 - Aivan:
