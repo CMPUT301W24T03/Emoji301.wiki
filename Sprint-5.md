@@ -43,7 +43,7 @@ March 18, 2024 to March 22, 2024
 ## March 21, 2024 (Thursday)
 - Akila:
 - Anwen:
-- Syjer:
+- Syjer: Add back feature in the map section.
 - Samuel:
 - Snehal:
 - Aivan:
