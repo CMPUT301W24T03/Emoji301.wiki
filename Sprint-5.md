@@ -46,14 +46,14 @@ March 18, 2024 to March 22, 2024
 - Syjer: Add back feature in the map section.
 - Samuel:
 - Snehal:
-- Aivan:
+- Aivan: studied for a midterm
 ## March 22, 2024 (Friday)
 - Akila:
 - Anwen: 
 - Syjer: Updated Figma QR buttons to every event detail page.
 - Samuel:
 - Snehal:
-- Aivan:
+- Aivan: Studied for a midterm. 
 # Sprint Review & Retrospective
 ## Attendees
 - [ ] Akila
