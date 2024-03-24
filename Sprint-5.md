@@ -3,7 +3,7 @@
 - [x] Akila
 - [x] Aivan
 - [x] Anwen
-- [ ] Samuel
+- [x] Samuel
 - [x] Snehal
 - [x] Syjer
 ## Time Frame
