@@ -56,11 +56,16 @@ March 18, 2024 to March 22, 2024
 - Aivan: Studied for a midterm. 
 # Sprint Review & Retrospective
 ## Attendees
-- [ ] Akila
-- [ ] Aivan
-- [ ] Anwen
-- [ ] Samuel
-- [ ] Snehal
-- [ ] Syjer
+- [x] Akila
+- [x] Aivan
+- [x] Anwen
+- [x] Samuel
+- [x] Snehal
+- [x] Syjer
 ## Completed Work
+- Fragments for the check in and signup are done. Just need the data. \
+- Map implementation is semicompleted. 
+- Events are appearing properly. 
 ## Takeaways
+- Get as much done before the end of next week so that we could iron out the bugs and potential issues. 
+- Put the US we are working on in the right category in the backlog. 
