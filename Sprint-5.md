@@ -34,7 +34,7 @@ March 18, 2024 to March 22, 2024
 - Snehal:
 - Aivan: Worked on other projects. Will watch videos on notifications
 ## March 20, 2024 (Wednesday)
-- Akila:
+- Akila: brainstorming ways to do admin activity and delegating tasks to myself and samuel
 - Anwen: Finished QR scanning.
 - Syjer: Worked on the map(already have an activity and the map is working) and did some updates on the Figma
 - Samuel:
