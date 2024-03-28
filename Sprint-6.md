@@ -28,14 +28,14 @@ March 25, 2024 to March 29, 2024
 - Syjer: 
 - Samuel:
 - Snehal:
-- Aivan: 
+- Aivan: implemented the notification dialog popup. Will work on FCM token
 ## March 27, 2024 (Wednesday)
 - Akila:
 - Anwen: 
 - Syjer: 
 - Samuel:
 - Snehal:
-- Aivan: 
+- Aivan: fixed some CI error. 
 ## March 28, 2024 (Thursday)
 - Akila:
 - Anwen:
