@@ -17,21 +17,21 @@ March 25, 2024 to March 29, 2024
 # Daily Standups
 ## March 25, 2024 (Monday)
 - Akila: checking on samuel to see if the UI portion is done and more brain storming 
-- Anwen: 
+- Anwen: Working on implementation of QR scanning for events.
 - Syjer: 
 - Samuel:
 - Snehal:
 - Aivan: 
 ## March 26, 2024 (Tuesday)
 - Akila: Worked a bit on integrating the firebase storage image part for login and profile activity.
-- Anwen: 
+- Anwen: Finished implementation of QR scanning for events. Switching to QR scanning for check-in.
 - Syjer: 
 - Samuel:
 - Snehal:
 - Aivan: implemented the notification dialog popup. Will work on FCM token
 ## March 27, 2024 (Wednesday)
 - Akila: Finished intergrating firebase storage image part to other user stories. Moreover, added metadata aka tags to images for ease of deleting images for admin
-- Anwen: 
+- Anwen: Started working on QR scanning for check-in.
 - Syjer: 
 - Samuel:
 - Snehal:
