@@ -42,14 +42,14 @@ March 18, 2024 to March 22, 2024
 - Aivan: Finished template for 2 fragments for signedup and checkedin. Just need customarrayadatapter, content.xml and the data 
 ## March 21, 2024 (Thursday)
 - Akila:
-- Anwen:
+- Anwen: Started implementation on QR scan for checkin and event (leads to event page).
 - Syjer: Add back feature in the map section.
 - Samuel:
 - Snehal:
 - Aivan: studied for a midterm
 ## March 22, 2024 (Friday)
 - Akila:
-- Anwen: 
+- Anwen: Working on implementation on QR scan for checkin and event (leads to event page).
 - Syjer: Updated Figma QR buttons to every event detail page.
 - Samuel:
 - Snehal:
