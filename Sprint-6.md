@@ -16,28 +16,28 @@ March 25, 2024 to March 29, 2024
  
 # Daily Standups
 ## March 25, 2024 (Monday)
-- Akila:
+- Akila: checking on samuel to see if the UI portion is done and more brain storming 
 - Anwen: 
 - Syjer: 
 - Samuel:
 - Snehal:
 - Aivan: 
 ## March 26, 2024 (Tuesday)
-- Akila:
+- Akila: Worked a bit on integrating the firebase storage image part for login and profile activity.
 - Anwen: 
 - Syjer: 
 - Samuel:
 - Snehal:
 - Aivan: implemented the notification dialog popup. Will work on FCM token
 ## March 27, 2024 (Wednesday)
-- Akila:
+- Akila: Finished intergrating firebase storage image part to other user stories. Moreover, added metadata aka tags to images for ease of deleting images for admin
 - Anwen: 
 - Syjer: 
 - Samuel:
 - Snehal:
 - Aivan: fixed some CI error. 
 ## March 28, 2024 (Thursday)
-- Akila:
+- Akila: 
 - Anwen:
 - Syjer: Add back feature in the map section.
 - Samuel:
