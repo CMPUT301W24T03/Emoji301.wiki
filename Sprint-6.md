@@ -27,28 +27,28 @@ March 25, 2024 to March 29, 2024
 - Anwen: Working on implementation of QR scanning for events.
 - Syjer: 
 - Samuel:
-- Snehal:
+- Snehal: Fixing some suggestions which were made earlier on
 - Aivan: 
 ## March 26, 2024 (Tuesday)
 - Akila: Worked a bit on integrating the firebase storage image part for login and profile activity.
 - Anwen: Finished implementation of QR scanning for events. Switching to QR scanning for check-in.
 - Syjer: 
 - Samuel:
-- Snehal:
+- Snehal: "Course catchup"
 - Aivan: implemented the notification dialog popup. Will work on FCM token
 ## March 27, 2024 (Wednesday)
 - Akila: Finished intergrating firebase storage image part to other user stories. Moreover, added metadata aka tags to images for ease of deleting images for admin
 - Anwen: Started working on QR scanning for check-in.
 - Syjer: 
 - Samuel:
-- Snehal:
+- Snehal: Fixed parts in event details page to show up the notifications button only for organizers. Created AttendeesArrayAdapter and started working on how to display all the signed up users for the event.
 - Aivan: fixed some CI error. 
 ## March 28, 2024 (Thursday)
 - Akila: 
 - Anwen:
 - Syjer: Add back feature in the map section.
 - Samuel:
-- Snehal:
+- Snehal: Completed displaying signed up users by finishing the signedupattendees fragment. Also helped Syjer with how to implement the admin image part. 
 - Aivan: fixed the test case for fragment. Currently implementing FCM token 
 ## March 29, 2024 (Friday)
 - Akila:
@@ -68,5 +68,6 @@ March 25, 2024 to March 29, 2024
 ## Completed Work
 - fixed development. 
 - fixed some bugs. 
+- Organizers can view list of signed up users
 ## Takeaways
 - Get a potential working build out before next week
