@@ -66,6 +66,8 @@ March 18, 2024 to March 22, 2024
 - Fragments for the check in and signup are done. Just need the data. \
 - Map implementation is semicompleted. 
 - Events are appearing properly. 
+- Users can sign up to events
+- If event reached capacity, users will not be allowed to sign up to the event.
 ## Takeaways
 - Get as much done before the end of next week so that we could iron out the bugs and potential issues. 
 - Put the US we are working on in the right category in the backlog. 
