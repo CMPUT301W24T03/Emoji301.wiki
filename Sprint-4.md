@@ -65,6 +65,8 @@ March 11, 2024 to March 15, 2024
 ## Completed Work
 - Demoed the main branch 
 - Received feedbacks from TA
+- Integrated database for events part and made them appear into the screen
+- Worked on the other event home page such that attendees can actually view all the events available.
 ## Takeaways
 - Make some parts more User friendly. (will require updating the figma as well)
 - Get more US done. 
