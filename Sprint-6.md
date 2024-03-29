@@ -1,19 +1,26 @@
 # Sprint Planning
 ## Attendees
-- [ ] Akila
-- [ ] Aivan
-- [ ] Anwen
-- [ ] Samuel
-- [ ] Snehal
-- [ ] Syjer
+- [x] Akila
+- [x] Aivan
+- [x] Anwen
+- [x] Samuel
+- [x] Snehal
+- [x] Syjer
 ## Time Frame
 March 25, 2024 to March 29, 2024
 
 ## Discussion 
-
+- Where would FCM token be. 
+- Database collections
+- CI error
+- Map implementation
 
 ## Sprint Plan and Assignment
- 
+- Akila and Samuel will focus on finishing admin. 
+- Aivan will focus on implementing the notification.
+- Snehal will focus on finishing up events.
+- Anwen will implement parts of the map with Syjer
+- Anyone done will help others on the topic they are assigned on.
 # Daily Standups
 ## March 25, 2024 (Monday)
 - Akila: checking on samuel to see if the UI portion is done and more brain storming 
@@ -42,7 +49,7 @@ March 25, 2024 to March 29, 2024
 - Syjer: Add back feature in the map section.
 - Samuel:
 - Snehal:
-- Aivan: studied for a midterm
+- Aivan: fixed the test case for fragment. Currently implementing FCM token 
 ## March 29, 2024 (Friday)
 - Akila:
 - Anwen: 
@@ -53,10 +60,13 @@ March 25, 2024 to March 29, 2024
 # Sprint Review & Retrospective
 ## Attendees
 - [ ] Akila
-- [ ] Aivan
-- [ ] Anwen
-- [ ] Samuel
+- [x] Aivan
+- [x] Anwen
+- [x] Samuel
 - [ ] Snehal
-- [ ] Syjer
+- [x] Syjer
 ## Completed Work
+- fixed development. 
+- fixed some bugs. 
 ## Takeaways
+- Get a potential working build out before next week
