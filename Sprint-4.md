@@ -24,35 +24,35 @@ March 11, 2024 to March 15, 2024
 - Anwen: Researched more on geo-tagging for QR check-in. I found out that we only need to have location permissions enabled.
 - Syjer:
 - Samuel:
-- Snehal:
+- Snehal: Worked on integrating the databases for events
 - Aivan: Studying for a midterm. Will finish up javadocs and add more tests for the 3 fragments
 ## March 12, 2024 (Tuesday)
 - Akila: ended up heavily modifying profile activity to upload images properly, add to database, switch from main activity to event home if user has created an account already, removing images
 - Anwen: Catching up on coursework.
 - Syjer:
 - Samuel:
-- Snehal:
+- Snehal: Continued to integrate the database and fix major bugs
 - Aivan: Working on the 3 fragments test. Will try to finish it up and then start on implementing notifications. 
 ## March 13, 2024 (Wednesday)
 - Akila:
 - Anwen: Catching up on coursework.
 - Syjer:
 - Samuel:
-- Snehal:
+- Snehal: Fix the QR Code section as I have made sure that now the QR code actually functions properly
 - Aivan: Looked for solutions for the failed fragment test. Will look for a resolution or a work-around to the problem. 
 ## March 14, 2024 (Thursday)
 - Akila:
 - Anwen: More research on QR scanning was done.
 - Syjer:
 - Samuel:
-- Snehal:
+- Snehal: 
 - Aivan:
 ## March 15, 2024 (Friday)
 - Akila:
 - Anwen: Catching up on coursework.
 - Syjer:
 - Samuel:
-- Snehal:
+- Snehal: Worked towards the database towards the event homepage and made all the event appear on the Other HomePage section
 - Aivan: Catching up on other courses.
 # Sprint Review & Retrospective
 ## Attendees
