@@ -56,7 +56,7 @@ March 25, 2024 to March 29, 2024
 - Syjer: 
 - Samuel:
 - Snehal:
-- Aivan: 
+- Aivan: FCM token is now generated when the user enables notifications. Will try to see if I can use the token to receive messages using firebase messaging website.
 # Sprint Review & Retrospective
 ## Attendees
 - [ ] Akila
