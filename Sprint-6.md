@@ -45,14 +45,14 @@ March 25, 2024 to March 29, 2024
 - Aivan: fixed some CI error. 
 ## March 28, 2024 (Thursday)
 - Akila: 
-- Anwen:
+- Anwen: Working on QR Scanning for check-in.
 - Syjer: Add back feature in the map section.
 - Samuel:
 - Snehal: Completed displaying signed up users by finishing the signedupattendees fragment. Also helped Syjer with how to implement the admin image part. 
 - Aivan: fixed the test case for fragment. Currently implementing FCM token 
 ## March 29, 2024 (Friday)
 - Akila:
-- Anwen: 
+- Anwen: Finished QR scanning for check-in.
 - Syjer: 
 - Samuel:
 - Snehal:
