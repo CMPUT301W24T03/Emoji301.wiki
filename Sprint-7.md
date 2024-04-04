@@ -34,7 +34,7 @@ April 1, 2024- April 5, 2024
 - Syjer: 
 - Samuel:
 - Snehal: 
-- Aivan: 
+- Aivan: Fixed Notifications. w
 ## March 28, 2024 (Thursday)
 - Akila: 
 - Anwen: 
