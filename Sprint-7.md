@@ -1,18 +1,19 @@
 # Sprint Planning
 ## Attendees
-- [ ] Akila
-- [ ] Aivan
-- [ ] Anwen
-- [ ] Samuel
-- [ ] Snehal
-- [ ] Syjer
+- [x] Akila
+- [x] Aivan
+- [x] Anwen
+- [x] Samuel
+- [x] Snehal
+- [x] Syjer
 ## Time Frame
 April 1, 2024- April 5, 2024
 
 ## Discussion 
-
+- Fix some bugs and clean up. 
+- Plan a script for our 5mins presentation.
 ## Sprint Plan and Assignment
-
+- Aivan will try to fix notifications and upload it to database so that it can be loaded into notification list. 
 # Daily Standups
 ## April 1, 2024 (Monday)
 - Akila: 
@@ -51,12 +52,14 @@ April 1, 2024- April 5, 2024
 - Aivan:
 # Sprint Review & Retrospective
 ## Attendees
-- [ ] Akila
-- [ ] Aivan
-- [ ] Anwen
-- [ ] Samuel
-- [ ] Snehal
-- [ ] Syjer
+- [x] Akila
+- [x] Aivan
+- [x] Anwen
+- [x] Samuel
+- [x] Snehal
+- [x] Syjer
 ## Completed Work
-
+- Demoed most of the app. (with some bugs but its ok)
 ## Takeaways
+- Plan a script. 
+- Iron out and ensure the application is fully functional
