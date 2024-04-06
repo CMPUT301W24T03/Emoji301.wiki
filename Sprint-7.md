@@ -20,7 +20,7 @@ April 1, 2024- April 5, 2024
 - Anwen: Holiday, took today off.
 - Syjer: 
 - Samuel:
-- Snehal: 
+- Snehal: Tested the scan qr code for checked in users and realized there were some bugs with getting into the firebase. I have fixed it and made them appear into the firebase as an array while working on the attendee Adapter to get the views done for checked in users. 
 - Aivan: Using the firebase messaging website, users with notifications on can now receive notifications. Refer to the PR for video demonstration. Will implement topics. 
 ## April 2, 2024 (Tuesday)
 - Akila: 
