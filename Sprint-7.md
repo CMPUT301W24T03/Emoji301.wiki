@@ -48,7 +48,7 @@ April 1, 2024- April 5, 2024
 - Anwen: 
 - Syjer: 
 - Samuel:
-- Snehal: 
+- Snehal: Tested the push notifications with Aivan, and got it to work faster. Went through the notifications functions and code and created the XML of a new Announcement activity while creating the array adapter for displaying Notifications. Worked on getting some of the functions to work without yet completing all these. 
 - Aivan:
 # Sprint Review & Retrospective
 ## Attendees
@@ -56,7 +56,7 @@ April 1, 2024- April 5, 2024
 - [x] Aivan
 - [x] Anwen
 - [x] Samuel
-- [x] Snehal: Tested the push notifications with Aivan, and got it to work faster. Went through the notifications functions and code and created the XML of a new Announcement activity while creating the array adapter for displaying Notifications. Worked on getting some of the functions to work without yet completing all these. 
+- [x] Snehal: 
 - [x] Syjer
 ## Completed Work
 - Demoed most of the app. (with some bugs but its ok)
