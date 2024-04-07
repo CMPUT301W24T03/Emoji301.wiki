@@ -29,21 +29,21 @@ April 1, 2024- April 5, 2024
 - Samuel:
 - Snehal: Fixed more bugs because development was bugging out due to the recent implementation of admin. Was fixed by passing some more intents. Also preparing for the midterm exam. 
 - Aivan: Using the firebase messaging website, users subscribe to a topic can now receive notifications. will implement Admin SDK to allow the user to send notifications rather than using the firebase messaging website. 
-## March 27, 2024 (Wednesday)
+## April 3, 2024 (Wednesday)
 - Akila: 
 - Anwen: Still fixing bugs in QR scanning.
 - Syjer: 
 - Samuel:
 - Snehal: Worked on getting users checked in. Organizers can view users who have checked into the event and how many times they have checked into the event. Helped Anwen with getting the geo location coordinates into the database. More testing and debugging. 
 - Aivan: Fixed Notifications. w
-## March 28, 2024 (Thursday)
+## April 4, 2024 (Thursday)
 - Akila: 
 - Anwen: 
 - Syjer: 
 - Samuel:
 - Snehal: Worked on Database unit testing on events. These includes creating mock objects for users as well as events and then checking if events get added into the database, if we can retrieve events based on organizers' uid, if we can retrieve events based on event id and if we can fetch all events from the database which is mainly for the othereventhome class. Testing works successfully while deleting the mock events from the firebase collections.
 - Aivan:
-## March 29, 2024 (Friday)
+## April 5, 2024 (Friday)
 - Akila: 
 - Anwen: 
 - Syjer: 
