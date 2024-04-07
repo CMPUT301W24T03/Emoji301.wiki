@@ -63,3 +63,4 @@ April 1, 2024- April 5, 2024
 ## Takeaways
 - Plan a script. 
 - Iron out and ensure the application is fully functional
+- Finish up all the notification-related US before the deadline
