@@ -35,21 +35,21 @@ April 1, 2024- April 5, 2024
 - Syjer: 
 - Samuel: UML and CRC card updating
 - Snehal: Worked on getting users checked in. Organizers can view users who have checked into the event and how many times they have checked into the event. Helped Anwen with getting the geo location coordinates into the database. More testing and debugging. 
-- Aivan: Fixed Notifications. w
+- Aivan: Fixed Notifications
 ## April 4, 2024 (Thursday)
 - Akila: 
 - Anwen: 
 - Syjer: 
 - Samuel: UML and CRC card updating
 - Snehal: Worked on Database unit testing on events. These includes creating mock objects for users as well as events and then checking if events get added into the database, if we can retrieve events based on organizers' uid, if we can retrieve events based on event id and if we can fetch all events from the database which is mainly for the othereventhome class. Testing works successfully while deleting the mock events from the firebase collections.
-- Aivan:
+- Aivan: Fixed notifications such that it is actually being sent to the topics. Will implement the notification for organizer when attendee count has been reached
 ## April 5, 2024 (Friday)
 - Akila: 
 - Anwen: 
 - Syjer: 
 - Samuel: finishing up test cases.
 - Snehal: Tested the push notifications with Aivan, and got it to work faster. Went through the notifications functions and code and created the XML of a new Announcement activity while creating the array adapter for displaying Notifications. Worked on getting some of the functions to work without yet completing all these. 
-- Aivan:
+- Aivan: Implemented another way to send notification(s) to device such as when the organizer's event has reached its milestone
 # Sprint Review & Retrospective
 ## Attendees
 - [x] Akila
