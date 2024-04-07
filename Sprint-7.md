@@ -19,35 +19,35 @@ April 1, 2024- April 5, 2024
 - Akila: 
 - Anwen: Holiday, took today off.
 - Syjer: 
-- Samuel:
+- Samuel: Holiday.
 - Snehal: Tested the scan qr code for checked in users and realized there were some bugs with getting into the firebase. I have fixed it and made them appear into the firebase as an array while working on the attendee Adapter to get the views done for checked in users. Organizers can view checked in people but it is done horribly as the same user can appear twice.
 - Aivan: Using the firebase messaging website, users with notifications on can now receive notifications. Refer to the PR for video demonstration. Will implement topics. 
 ## April 2, 2024 (Tuesday)
 - Akila: 
 - Anwen: Fixing bugs in QR scanning.
 - Syjer: 
-- Samuel:
+- Samuel: Found some bugs with events, trying to fix them with team
 - Snehal: Fixed more bugs because development was bugging out due to the recent implementation of admin. Was fixed by passing some more intents. Also preparing for the midterm exam. 
 - Aivan: Using the firebase messaging website, users subscribe to a topic can now receive notifications. will implement Admin SDK to allow the user to send notifications rather than using the firebase messaging website. 
 ## April 3, 2024 (Wednesday)
 - Akila: 
 - Anwen: Still fixing bugs in QR scanning.
 - Syjer: 
-- Samuel:
+- Samuel: UML and CRC card updating
 - Snehal: Worked on getting users checked in. Organizers can view users who have checked into the event and how many times they have checked into the event. Helped Anwen with getting the geo location coordinates into the database. More testing and debugging. 
 - Aivan: Fixed Notifications. w
 ## April 4, 2024 (Thursday)
 - Akila: 
 - Anwen: 
 - Syjer: 
-- Samuel:
+- Samuel: UML and CRC card updating
 - Snehal: Worked on Database unit testing on events. These includes creating mock objects for users as well as events and then checking if events get added into the database, if we can retrieve events based on organizers' uid, if we can retrieve events based on event id and if we can fetch all events from the database which is mainly for the othereventhome class. Testing works successfully while deleting the mock events from the firebase collections.
 - Aivan:
 ## April 5, 2024 (Friday)
 - Akila: 
 - Anwen: 
 - Syjer: 
-- Samuel:
+- Samuel: finishing up test cases.
 - Snehal: Tested the push notifications with Aivan, and got it to work faster. Went through the notifications functions and code and created the XML of a new Announcement activity while creating the array adapter for displaying Notifications. Worked on getting some of the functions to work without yet completing all these. 
 - Aivan:
 # Sprint Review & Retrospective
