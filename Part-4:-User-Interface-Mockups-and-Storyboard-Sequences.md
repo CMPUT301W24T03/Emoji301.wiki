@@ -1,5 +1,5 @@
 # User Interface Mockups
-insert image  
+![image](https://github.com/CMPUT301W24T03/Emoji301/assets/79682168/188ce6ab-3bd0-43ea-adca-6eefc3296c4d)
 [Link](https://www.figma.com/file/kuGqLlUoOVnByZdmhrimDR/EmojiBrite?type=design&node-id=83-1244&mode=design&t=GGQrvcwQOD9vugGp-0)
 # Storyboard Sequences
 ## Administrator (Part 3)
