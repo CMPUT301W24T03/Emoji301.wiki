@@ -7,7 +7,7 @@
 ## Organizer (Part 2)
 ![image](https://github.com/CMPUT301W24T03/Emoji301/assets/79682168/d2801149-8bf4-4827-831e-785106976116)
 ## Attendees (Part 1)
-![image](https://github.com/CMPUT301W24T03/Emoji301/assets/79682168/f5a13596-2742-4026-8e68-c750b754e648)
+![image](https://github.com/CMPUT301W24T03/Emoji301/assets/79682168/e350856d-9a15-48ee-b07c-054ba3dc0206)
 ## Full storyboard sequence
 ![image](https://github.com/CMPUT301W24T03/Emoji301/assets/79682168/5a7976fd-2bf9-44cb-bfa3-9cedbff6f8c2)
 [Link](https://www.figma.com/file/kuGqLlUoOVnByZdmhrimDR/EmojiBrite?type=design&node-id=83-1244&mode=design&t=GGQrvcwQOD9vugGp-0)
