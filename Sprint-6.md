@@ -44,14 +44,14 @@ March 25, 2024 to March 29, 2024
 - Snehal: Fixed parts in event details page to show up the notifications button only for organizers. Created AttendeesArrayAdapter and started working on how to display all the signed up users for the event.
 - Aivan: fixed some CI error. 
 ## March 28, 2024 (Thursday)
-- Akila: 
+- Akila: working on admin activity
 - Anwen: Working on QR Scanning for check-in.
 - Syjer: Add back feature in the map section.
 - Samuel: Worked on some test cases.
 - Snehal: Completed displaying signed up users by finishing the signedupattendees fragment. Also helped Syjer with how to implement the admin image part. 
 - Aivan: fixed the test case for fragment. Currently implementing FCM token 
 ## March 29, 2024 (Friday)
-- Akila:
+- Akila:working on admin activity accounts
 - Anwen: Finished QR scanning for check-in.
 - Syjer: Worked on other course stuff.
 - Samuel: Worked on some more test cases.
