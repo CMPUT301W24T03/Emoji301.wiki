@@ -9,5 +9,5 @@
 ## Attendees (Part 1)
 ![image](https://github.com/CMPUT301W24T03/Emoji301/assets/79682168/ddb87c03-a567-4008-a419-5f324440eefa)
 ## Full storyboard sequence
-![image](https://github.com/CMPUT301W24T03/Emoji301/assets/79682168/6ae4a528-e0f3-4fda-8dcf-a4f0eb450b64)
+![image](https://github.com/CMPUT301W24T03/Emoji301/assets/79682168/fc4d1a67-0080-40ea-af7e-eaa31b794a29)
 [Link](https://www.figma.com/file/kuGqLlUoOVnByZdmhrimDR/EmojiBrite?type=design&node-id=83-1244&mode=design&t=GGQrvcwQOD9vugGp-0)
