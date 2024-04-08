@@ -1,5 +1,5 @@
 # User Interface Mockups
-![image](https://github.com/CMPUT301W24T03/Emoji301/assets/79682168/08a2ec13-6f61-4e32-8a55-32bdde192c47)
+![image](https://github.com/CMPUT301W24T03/Emoji301/assets/79682168/d1af49b0-2a5d-4dc7-8de2-7696875b786c)
 [Link to the UI](https://www.figma.com/file/kuGqLlUoOVnByZdmhrimDR/EmojiBrite?type=design&node-id=2-4&mode=design&t=GGQrvcwQOD9vugGp-0)
 # Storyboard Sequences
 ## Administrator (Part 3)
@@ -7,7 +7,7 @@
 ## Organizer (Part 2)
 ![image](https://github.com/CMPUT301W24T03/Emoji301/assets/79682168/ad9cf8b4-891d-45e2-bfb0-55d37346be14)
 ## Attendees (Part 1)
-![image](https://github.com/CMPUT301W24T03/Emoji301/assets/79682168/e350856d-9a15-48ee-b07c-054ba3dc0206)
+![image](https://github.com/CMPUT301W24T03/Emoji301/assets/79682168/ddb87c03-a567-4008-a419-5f324440eefa)
 ## Full storyboard sequence
 ![image](https://github.com/CMPUT301W24T03/Emoji301/assets/79682168/6ae4a528-e0f3-4fda-8dcf-a4f0eb450b64)
 [Link](https://www.figma.com/file/kuGqLlUoOVnByZdmhrimDR/EmojiBrite?type=design&node-id=83-1244&mode=design&t=GGQrvcwQOD9vugGp-0)
